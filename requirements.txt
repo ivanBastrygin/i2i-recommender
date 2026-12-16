@@ -1,0 +1,6 @@
+duckdb==2.0.1
+catboost==1.2.10
+pandas>=2.2,<4
+polars[rtcompat]==2.2.0
+pyarrow>=19
+notebook>=7,<8
